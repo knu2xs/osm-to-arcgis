@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0", "setuptools-scm>=8.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+
+name = "osm-to-arcgis"
+
+version = "0.0.0"
+
+authors = [
+  { name="Joel McCune (http://github.com/knu2xs)"},
+]
+
+description = "Downloading and converting Open Street Map data to ArcGIS for use in analysis and mapping."
+
+readme = "README.md"
+
+requires-python = ">=3.9"
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+]
+
+
+
+dependencies = [
+    "arcgis>=2.2.0",
+    "numpy>=1.7",
+    "pandas>=1.0.5",
+    "pyarrow>=1.0.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["osm_to_arcgis"]
